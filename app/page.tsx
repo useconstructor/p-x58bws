@@ -481,7 +481,7 @@ export default function Home() {
                 <CardContent className="text-center">
                   <div className="mb-6">
                     <span className="text-4xl font-serif font-semibold text-charcoal">
-                      ${plan.price}
+                      €{plan.price}
                     </span>
                     <span className="text-taupe text-sm ml-1">{plan.frequency}</span>
                   </div>
