@@ -251,7 +251,7 @@ export default function Home() {
                   size="lg"
                   className="bg-copper hover:bg-copper/90 text-white rounded-full px-8 text-base"
                 >
-                  <a href="#pricing">Start Your Subscription</a>
+                  <a href="#pricing">Start My Garden</a>
                 </Button>
                 <Button
                   asChild
