@@ -305,6 +305,13 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Testimonial Quote */}
+      <div className="py-8 bg-cream text-center">
+        <p className="text-taupe text-lg italic">
+          &ldquo;Best flowers I&apos;ve ever received!&rdquo; — Maria G.
+        </p>
+      </div>
+
       {/* How It Works */}
       <section id="how-it-works" className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
